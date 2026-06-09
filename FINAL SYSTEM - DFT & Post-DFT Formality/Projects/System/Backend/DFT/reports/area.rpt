@@ -1,0 +1,94 @@
+ 
+****************************************
+Report : area
+Design : SYS_TOP
+Version: K-2015.06
+Date   : Wed Oct  1 06:03:00 2025
+****************************************
+
+Library(s) Used:
+
+    scmetro_tsmc_cl013g_rvt_ss_1p08v_125c (File: /home/IC/tsmc_fb_cl013g_sc/aci/sc-m/synopsys/scmetro_tsmc_cl013g_rvt_ss_1p08v_125c.db)
+
+Number of ports:                          978
+Number of nets:                          2977
+Number of cells:                         2002
+Number of combinational cells:           1496
+Number of sequential cells:               455
+Number of macros/black boxes:               0
+Number of buf/inv:                        293
+Number of references:                      26
+
+Combinational area:              13231.991755
+Buf/Inv area:                     1141.399026
+Noncombinational area:           13862.703163
+Macro/Black Box area:                0.000000
+Net Interconnect area:      undefined  (No wire load specified)
+
+Total cell area:                 27094.694918
+Total area:                 undefined
+
+Hierarchical area distribution
+------------------------------
+
+                                  Global cell area            Local cell area
+                                  -------------------  ------------------------------ 
+Hierarchical cell                 Absolute    Percent  Combi-      Noncombi-   Black-
+                                  Total       Total    national    national    boxes   Design
+--------------------------------  ----------  -------  ----------  ----------  ------  -----------------------------------------------------
+SYS_TOP                           27094.6949    100.0    134.1438      0.0000  0.0000  SYS_TOP
+ALU1                               5025.6858     18.5      7.0602      0.0000  0.0000  ALU_00000008_00000008_test_1
+ALU1/ALU_OUT_MUX                    175.3283      0.6    175.3283      0.0000  0.0000  ALU_MUX_00000008
+ALU1/ARU1                          3337.1212     12.3    188.2720    296.5284  0.0000  ARITHMATIC_UNIT_00000008_00000008_test_1
+ALU1/ARU1/add_39                    222.3963      0.8    222.3963      0.0000  0.0000  ARITHMATIC_UNIT_00000008_00000008_DW01_add_0
+ALU1/ARU1/div_42                   1428.5138      5.3   1428.5138      0.0000  0.0000  ARITHMATIC_UNIT_00000008_00000008_DW_div_uns_0
+ALU1/ARU1/mult_41                   948.4202      3.5    948.4202      0.0000  0.0000  ARITHMATIC_UNIT_00000008_00000008_DW02_mult_0
+ALU1/ARU1/sub_40                    252.9905      0.9    252.9905      0.0000  0.0000  ARITHMATIC_UNIT_00000008_00000008_DW01_sub_0
+ALU1/CMPU1                          368.3071      1.4    269.4643     98.8428  0.0000  CMP_UNIT_00000008_00000008_test_1
+ALU1/D1                              36.4777      0.1     36.4777      0.0000  0.0000  Decoder
+ALU1/LU1                            604.8238      2.2    308.2954    296.5284  0.0000  LOGIC_UNIT_00000008_00000008_test_1
+ALU1/OUT_VALID_MUX                   27.0641      0.1     27.0641      0.0000  0.0000  ALU_MUX_Output_data_width1
+ALU1/SHU1                           469.5033      1.7    172.9749    296.5284  0.0000  SHIFT_UNIT_00000008_00000008_test_1
+Data_syncrhonizer                   937.8299      3.5    310.6488    627.1811  0.0000  DATA_SYNC_00000002_00000008_test_1
+FIFO                               5048.0431     18.6     14.1204      0.0000  0.0000  ASYNC_FIFO_00000008_00000008_00000004_00000002_test_1
+FIFO/BIT_W2q_rptr                   329.4760      1.2      0.0000    329.4760  0.0000  BIT_SYNC_00000002_00000005_test_0
+FIFO/BIT_r2q_wptr                   329.4760      1.2      0.0000    329.4760  0.0000  BIT_SYNC_00000002_00000005_test_1
+FIFO/Clogic                           5.8835      0.0      5.8835      0.0000  0.0000  Comb_logic
+FIFO/FIFO_MEM                      3280.6397     12.1   1219.0612   2061.5784  0.0000  FIFO_MEMORY_00000008_00000008_00000004_test_1
+FIFO/FIFO_RPTRREMPTY                606.0005      2.2    212.9827    393.0178  0.0000  FIFO_rptr_rempty_00000004_test_1
+FIFO/FIFO_WPTRFULL                  482.4470      1.8    185.9186    296.5284  0.0000  FIFO_wprt_wfull_00000004_test_1
+Prescale_MUX                         37.6544      0.1     37.6544      0.0000  0.0000  MUX_prescale
+Pulse_gen                            71.7787      0.3      5.8835     65.8952  0.0000  PULSE_GEN_test_1
+Regfile                            7083.7343     26.1   2573.4430   4510.2913  0.0000  Register_file_00000008_00000004_test_1
+Reset_synchronizer1                  98.8428      0.4      0.0000     98.8428  0.0000  RST_SYNC_00000002_test_0
+Reset_synchronizer2                  98.8428      0.4      0.0000     98.8428  0.0000  RST_SYNC_00000002_test_1
+System_control                     2320.4524      8.6   1059.0300   1261.4224  0.0000  SYS_CTRL_00000008_00000004_test_1
+U1                                   15.2971      0.1     15.2971      0.0000  0.0000  mux2X1_0
+U2                                   11.7670      0.0     11.7670      0.0000  0.0000  mux2X1_6
+U3                                   11.7670      0.0     11.7670      0.0000  0.0000  mux2X1_5
+U4                                   11.7670      0.0     11.7670      0.0000  0.0000  mux2X1_4
+U5                                   11.7670      0.0     11.7670      0.0000  0.0000  mux2X1_3
+U6                                   11.7670      0.0     11.7670      0.0000  0.0000  mux2X1_2
+U7                                   11.7670      0.0     11.7670      0.0000  0.0000  mux2X1_1
+UARTRX                             2948.8103     10.9      8.2369      0.0000  0.0000  UART_RX_00000008_test_1
+UARTRX/FSM1                         567.1694      2.1    370.6605    196.5089  0.0000  UART_RX_FSM_00000008_test_1
+UARTRX/d                            414.1984      1.5    150.6176    263.5808  0.0000  deserializer_00000008_test_1
+UARTRX/ds                           562.4626      2.1    434.2023    128.2603  0.0000  data_sampling_test_1
+UARTRX/ebc                          744.8511      2.7    414.1984    330.6527  0.0000  edge_bit_counter_test_1
+UARTRX/pc                           562.4626      2.1    265.9342    296.5284  0.0000  parity_checker_00000008_test_1
+UARTRX/start                         44.7146      0.2     11.7670     32.9476  0.0000  start_checker_test_1
+UARTRX/stop                          44.7146      0.2     11.7670     32.9476  0.0000  stop_checker_test_1
+UARTTX                             1327.3176      4.9      7.0602      0.0000  0.0000  UART_TX_00000008_test_1
+UARTTX/U0_Serializer                543.6354      2.0    181.2118    362.4236  0.0000  Serializer_00000008_test_1
+UARTTX/U0_fsm                       221.2196      0.8     89.4292    131.7904  0.0000  uart_tx_fsm_test_1
+UARTTX/U0_mux                        60.0117      0.2     27.0641     32.9476  0.0000  mux_test_1
+UARTTX/U0_parity_calc               495.3907      1.8    198.8623    296.5284  0.0000  parity_calc_00000008_test_1
+clock_divider_UART_RX               917.8260      3.4    482.4470    328.2993  0.0000  ClkDiv_test_0
+clock_divider_UART_RX/add_48        107.0797      0.4    107.0797      0.0000  0.0000  ClkDiv_0_DW01_inc_0
+clock_divider_UART_TX               917.8260      3.4    482.4470    328.2993  0.0000  ClkDiv_test_1
+clock_divider_UART_TX/add_48        107.0797      0.4    107.0797      0.0000  0.0000  ClkDiv_1_DW01_inc_0
+clock_gating_ALU                     40.0078      0.1      0.0000     40.0078  0.0000  CLK_gate
+--------------------------------  ----------  -------  ----------  ----------  ------  -----------------------------------------------------
+Total                                                  13231.9918  13862.7032  0.0000
+
+1

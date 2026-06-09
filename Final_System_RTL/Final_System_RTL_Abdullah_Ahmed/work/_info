@@ -1,0 +1,957 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f MIXED_VERSIONS
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dC:/intelFPGA/20.1
+T_opt
+!s110 1759839301
+Vi33H9S<M>DWQg2B[Qi?1A1
+04 10 4 work SYS_TOP_tb fast 0
+=1-b44506d425f3-68e50444-2c5-83e0
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work +acc
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+R0
+vALU
+Z2 !s110 1766310840
+!i10b 1
+!s100 VkF@3KLBcFjCPV:`MfeTC3
+Z3 !s11b Dg1SIo80bB@j0V0VzS_@n1
+I_6V=K`K:hZ0bU^z6Cb`zY0
+Z4 VDg1SIo80bB@j0V0VzS_@n1
+Z5 dC:/DSK/engineering/Courses and internships/Digital Electornics/Digital Design (Temsah)/System/Final_System_RTL/Final_System_RTL_Abdullah_Ahmed
+w1758306726
+8../ALU/ALU.v
+F../ALU/ALU.v
+!i122 26
+L0 9 121
+Z6 OV;L;2020.1;71
+r1
+!s85 0
+31
+Z7 !s108 1766310840.000000
+Z8 !s107 ../ALU/SHIFT_UNIT.v|../ALU/LOGIC_UNIT.v|../ALU/Decoder.v|../ALU/CMP_UNIT.v|../ALU/ARITHMATIC_UNIT.V|../ALU/ALU_MUX.v|../ALU/ALU.v|
+Z9 !s90 -reportprogress|300|../ALU/ALU.v|../ALU/ALU_MUX.v|../ALU/ARITHMATIC_UNIT.V|../ALU/CMP_UNIT.v|../ALU/Decoder.v|../ALU/LOGIC_UNIT.v|../ALU/SHIFT_UNIT.v|
+!i113 1
+R1
+n@a@l@u
+vALU_MUX
+R2
+!i10b 1
+!s100 AmYVBJ5`gW;njnP>GPXzE1
+R3
+IG=mHAS_34KNI88ImOP:EJ0
+R4
+R5
+w1758219334
+8../ALU/ALU_MUX.v
+F../ALU/ALU_MUX.v
+!i122 26
+L0 1 24
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R1
+n@a@l@u_@m@u@x
+vARITHMATIC_UNIT
+R2
+!i10b 1
+!s100 zMc6_?5@hMkFEDo0hGP0H1
+R3
+I0EWG@DIU:YkczB<:l[dVU0
+R4
+R5
+w1758033378
+8../ALU/ARITHMATIC_UNIT.V
+F../ALU/ARITHMATIC_UNIT.V
+!i122 26
+L0 1 59
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R1
+n@a@r@i@t@h@m@a@t@i@c_@u@n@i@t
+vASYNC_FIFO
+R2
+!i10b 1
+!s100 zlBVnD7^BVmQoIa]<oLOL2
+R3
+INSU5Cb3=i40_`3;<o@nSI0
+R4
+R5
+w1758307375
+8../Asyncrhonous_FIFO/ASYNC_FIFO.v
+F../Asyncrhonous_FIFO/ASYNC_FIFO.v
+!i122 27
+L0 8 113
+R6
+r1
+!s85 0
+31
+R7
+Z10 !s107 ../Asyncrhonous_FIFO/FIFO_wprt_wfull.v|../Asyncrhonous_FIFO/FIFO_rptr_rempty.v|../Asyncrhonous_FIFO/FIFO_MEMORY.v|../Asyncrhonous_FIFO/Comb_logic.v|../Asyncrhonous_FIFO/BIT_SYNC.v|../Asyncrhonous_FIFO/ASYNC_FIFO.v|
+Z11 !s90 -reportprogress|300|../Asyncrhonous_FIFO/ASYNC_FIFO.v|../Asyncrhonous_FIFO/BIT_SYNC.v|../Asyncrhonous_FIFO/Comb_logic.v|../Asyncrhonous_FIFO/FIFO_MEMORY.v|../Asyncrhonous_FIFO/FIFO_rptr_rempty.v|../Asyncrhonous_FIFO/FIFO_wprt_wfull.v|
+!i113 1
+R1
+n@a@s@y@n@c_@f@i@f@o
+vBIT_SYNC
+R2
+!i10b 1
+!s100 8VMXC2WQ=Gbme`dg>EaEn0
+R3
+IVn9j=dlPEizQOzJCUF<TU2
+R4
+R5
+w1758307357
+8../Asyncrhonous_FIFO/BIT_SYNC.v
+F../Asyncrhonous_FIFO/BIT_SYNC.v
+!i122 27
+Z12 L0 1 50
+R6
+r1
+!s85 0
+31
+R7
+R10
+R11
+!i113 1
+R1
+n@b@i@t_@s@y@n@c
+vCLK_gate
+Z13 !s110 1766310841
+!i10b 1
+!s100 I0m8>;eiEh41A[C3E[<oR0
+R3
+I79Yj_WCX3L`El0Z]O?Oi:1
+R4
+R5
+w1757936235
+8../Clock_gating/CLK_gate.v
+F../Clock_gating/CLK_gate.v
+!i122 29
+L0 1 23
+R6
+r1
+!s85 0
+31
+Z14 !s108 1766310841.000000
+!s107 ../Clock_gating/CLK_gate.v|
+!s90 -reportprogress|300|../Clock_gating/CLK_gate.v|
+!i113 1
+R1
+n@c@l@k_gate
+vClkDiv
+R13
+!i10b 1
+!s100 T56L;`_SDnOib3REB<K2g2
+R3
+IVfQZNg8ZEn@PnF6VR[aLZ2
+R4
+R5
+w1758379201
+8..\Clock_divider\ClkDiv.v
+F..\Clock_divider\ClkDiv.v
+!i122 28
+L0 1 64
+R6
+r1
+!s85 0
+31
+R14
+Z15 !s107 ..\Clock_divider\ClkDiv.v|../Clock_divider/ClkDiv_tb.v|../Clock_divider/ClkDiv.v|
+Z16 !s90 -reportprogress|300|../Clock_divider/ClkDiv.v|../Clock_divider/ClkDiv_tb.v|
+!i113 1
+R1
+n@clk@div
+vClkDiv_tb
+R13
+!i10b 1
+!s100 P35ah?nCL8D2@cP^MLFSL1
+R3
+I2o?JeI17J?<L4aOOY0mKn2
+R4
+R5
+w1756380309
+8../Clock_divider/ClkDiv_tb.v
+F../Clock_divider/ClkDiv_tb.v
+!i122 28
+L0 3 113
+R6
+r1
+!s85 0
+31
+R14
+R15
+R16
+!i113 1
+R1
+n@clk@div_tb
+vCMP_UNIT
+R2
+!i10b 1
+!s100 HRI_N`mJR1P9bG7=>GIhm0
+R3
+Ibb0i1o2nb6Y739[W:@K>j0
+R4
+R5
+w1757930711
+8../ALU/CMP_UNIT.v
+F../ALU/CMP_UNIT.v
+!i122 26
+L0 1 57
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R1
+n@c@m@p_@u@n@i@t
+vComb_logic
+R2
+!i10b 1
+!s100 O:Pk5UhcAo[hJ[WAKAeAE3
+R3
+I8ReDXzR?NTFQ1TDOC[ONk0
+R4
+R5
+w1756935722
+8../Asyncrhonous_FIFO/Comb_logic.v
+F../Asyncrhonous_FIFO/Comb_logic.v
+!i122 27
+L0 1 15
+R6
+r1
+!s85 0
+31
+R7
+R10
+R11
+!i113 1
+R1
+n@comb_logic
+vdata_sampling
+Z17 !s110 1766310842
+!i10b 1
+!s100 M7BV@5LfnMhbfGHY3icbn0
+R3
+IlB2<_TiB?3Ghc_c^5JXfM3
+R4
+R5
+Z18 w1755185091
+8../UART_RX/data_sampling.v
+F../UART_RX/data_sampling.v
+!i122 37
+L0 1 45
+R6
+r1
+!s85 0
+31
+Z19 !s108 1766310842.000000
+Z20 !s107 ..\UART_RX\UART_RX.v|../UART_RX/stop_checker.v|../UART_RX/start_checker.v|../UART_RX/parity_checker.v|../UART_RX/edge_bit_counter.v|../UART_RX/deserializer.v|../UART_RX/data_sampling.v|../UART_RX/UART_RX_tb.v|../UART_RX/UART_RX_MUX.v|../UART_RX/UART_RX_FSM.v|../UART_RX/UART_RX.v|
+Z21 !s90 -reportprogress|300|../UART_RX/UART_RX.v|../UART_RX/UART_RX_FSM.v|../UART_RX/UART_RX_MUX.v|../UART_RX/UART_RX_tb.v|../UART_RX/data_sampling.v|../UART_RX/deserializer.v|../UART_RX/edge_bit_counter.v|../UART_RX/parity_checker.v|../UART_RX/start_checker.v|../UART_RX/stop_checker.v|
+!i113 1
+R1
+vDATA_SYNC
+R13
+!i10b 1
+!s100 UXi]XFkNf^kjW0;8b2EzQ2
+R3
+I<HzDgC?oSzO5WKhHLmD9n1
+R4
+R5
+w1758200595
+8..\Data_syncrhonizer\DATA_SYNC.v
+F..\Data_syncrhonizer\DATA_SYNC.v
+!i122 30
+L0 1 74
+R6
+r1
+!s85 0
+31
+R14
+Z22 !s107 ..\Data_syncrhonizer\DATA_SYNC.v|../Data_syncrhonizer/DATA_SYNC_tb.v|../Data_syncrhonizer/DATA_SYNC.v|
+Z23 !s90 -reportprogress|300|../Data_syncrhonizer/DATA_SYNC.v|../Data_syncrhonizer/DATA_SYNC_tb.v|
+!i113 1
+R1
+n@d@a@t@a_@s@y@n@c
+vDATA_SYNC_tb
+R13
+!i10b 1
+!s100 a=WSlTT6n8OnKU9Oe`=z>1
+R3
+IJ`[275bk:G4KCMehWJ4nc0
+R4
+R5
+w1757003987
+8../Data_syncrhonizer/DATA_SYNC_tb.v
+F../Data_syncrhonizer/DATA_SYNC_tb.v
+!i122 30
+L0 3 97
+R6
+r1
+!s85 0
+31
+R14
+R22
+R23
+!i113 1
+R1
+n@d@a@t@a_@s@y@n@c_tb
+vDecoder
+R2
+!i10b 1
+!s100 [Y3a6NBjQQnfV6QozUSgG0
+R3
+Iog7mF@Y>oYMblWHf6L8Sz3
+R4
+R5
+w1758381231
+8../ALU/Decoder.v
+F../ALU/Decoder.v
+!i122 26
+R12
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R1
+n@decoder
+vdeserializer
+R17
+!i10b 1
+!s100 nb;6W_;PSTP^zJYWL1RNm2
+R3
+I1Xd66Zmn^Hc5?Jc=l84LL3
+R4
+R5
+R18
+8../UART_RX/deserializer.v
+F../UART_RX/deserializer.v
+!i122 37
+L0 1 26
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+vedge_bit_counter
+R17
+!i10b 1
+!s100 ]^WK4JT_YKVN50M1Z<W580
+R3
+I0^KTb[8L9jfGlKR?jlh`W0
+R4
+R5
+R18
+8../UART_RX/edge_bit_counter.v
+F../UART_RX/edge_bit_counter.v
+!i122 37
+Z24 L0 1 53
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+vFIFO_MEMORY
+R2
+!i10b 1
+!s100 QD5_TQIlCF8^=H>5eK5NR1
+R3
+INFDDME8a7mCCL?9bSiX2b1
+R4
+R5
+w1758307346
+8../Asyncrhonous_FIFO/FIFO_MEMORY.v
+F../Asyncrhonous_FIFO/FIFO_MEMORY.v
+!i122 27
+L0 1 37
+R6
+r1
+!s85 0
+31
+R7
+R10
+R11
+!i113 1
+R1
+n@f@i@f@o_@m@e@m@o@r@y
+vFIFO_rptr_rempty
+R2
+!i10b 1
+!s100 ;hFB3_Rh6jZfe642jNQUD1
+R3
+IRiCB:m;ENHid;@HjU5g6d1
+R4
+R5
+w1758922391
+8../Asyncrhonous_FIFO/FIFO_rptr_rempty.v
+F../Asyncrhonous_FIFO/FIFO_rptr_rempty.v
+!i122 27
+L0 1 56
+R6
+r1
+!s85 0
+31
+R7
+R10
+R11
+!i113 1
+R1
+n@f@i@f@o_rptr_rempty
+vFIFO_wprt_wfull
+R2
+!i10b 1
+!s100 SBd_Q0_IlF[RmlQ7GkTUE0
+R3
+IG=P=^k[]QE36UCo>HA3f11
+R4
+R5
+w1758307387
+8../Asyncrhonous_FIFO/FIFO_wprt_wfull.v
+F../Asyncrhonous_FIFO/FIFO_wprt_wfull.v
+!i122 27
+Z25 L0 1 55
+R6
+r1
+!s85 0
+31
+R7
+R10
+R11
+!i113 1
+R1
+n@f@i@f@o_wprt_wfull
+vLOGIC_UNIT
+R2
+!i10b 1
+!s100 ?SzSiZRhN`oCMF8J_hgDf2
+R3
+IGlGSj^CAZz[oTH1akD_i<3
+R4
+R5
+w1757888765
+8../ALU/LOGIC_UNIT.v
+F../ALU/LOGIC_UNIT.v
+!i122 26
+R12
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R1
+n@l@o@g@i@c_@u@n@i@t
+vmux
+R17
+!i10b 1
+!s100 z4gGIE?_z;??i8>[e5Rf>1
+R3
+ISZeVMYmM2@b6Qlj=WIiF72
+R4
+R5
+Z26 w1758237615
+8../UART_TX/mux.v
+F../UART_TX/mux.v
+!i122 38
+L0 2 49
+R6
+r1
+!s85 0
+31
+R19
+!s107 ../UART_TX/uart_tx_fsm.v|../UART_TX/parity_calc.v|../UART_TX/mux.v|../UART_TX/UART_TX.v|../UART_TX/Serializer.v|
+Z27 !s90 -reportprogress|300|../UART_TX/Serializer.v|../UART_TX/UART_TX.v|../UART_TX/mux.v|../UART_TX/parity_calc.v|../UART_TX/uart_tx_fsm.v|
+!i113 1
+R1
+vMUX_prescale
+R13
+!i10b 1
+!s100 ;USgV6@YZl`2gLgfZW4LC2
+R3
+IDkhbHMEEfC[cgIW]o6fMZ1
+R4
+R5
+w1758307183
+8../MUX/MUX_prescale.v
+F../MUX/MUX_prescale.v
+!i122 31
+Z28 L0 1 19
+R6
+r1
+!s85 0
+31
+R14
+!s107 ../MUX/MUX_prescale.v|
+!s90 -reportprogress|300|../MUX/MUX_prescale.v|
+!i113 1
+R1
+n@m@u@x_prescale
+vparity_calc
+R17
+!i10b 1
+!s100 6f3FMM<G>g^49e9Z]>HaM0
+R3
+I?ZCdn_0ZMKhiWa`z1kzCj2
+R4
+R5
+R26
+8../UART_TX/parity_calc.v
+F../UART_TX/parity_calc.v
+!i122 38
+R24
+R6
+r1
+!s85 0
+31
+R19
+Z29 !s107 ../UART_TX/uart_tx_fsm.v|../UART_TX/parity_calc.v|../UART_TX/mux.v|../UART_TX/UART_TX.v|../UART_TX/Serializer.v|
+R27
+!i113 1
+R1
+vparity_checker
+R17
+!i10b 1
+!s100 RI35mHz1KeMD?d[X_2[nW2
+R3
+INjPD8RA?hQAO_4B?LQfV02
+R4
+R5
+R18
+8../UART_RX/parity_checker.v
+F../UART_RX/parity_checker.v
+!i122 37
+R25
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+vPULSE_GEN
+R13
+!i10b 1
+!s100 NKZZgQbW0l:E`3;7I8YA13
+R3
+IOI8Y:a9@U>Id@@Ihl982O2
+R4
+R5
+w1757860638
+8../Pulse_generator/PULSE_GEN.v
+F../Pulse_generator/PULSE_GEN.v
+!i122 32
+L0 1 28
+R6
+r1
+!s85 0
+31
+R14
+!s107 ../Pulse_generator/PULSE_GEN.v|
+!s90 -reportprogress|300|../Pulse_generator/PULSE_GEN.v|
+!i113 1
+R1
+n@p@u@l@s@e_@g@e@n
+vRegister_file
+R13
+!i10b 1
+!s100 T<4Phc0n<RAE]aUz`:Q9P2
+R3
+I9:R7;nheKzcZ]X;c`YZ:]1
+R4
+R5
+w1758049379
+8../Register_file/Register_file.v
+F../Register_file/Register_file.v
+!i122 33
+L0 1 60
+R6
+r1
+!s85 0
+31
+R14
+!s107 ../Register_file/Register_file.v|
+!s90 -reportprogress|300|../Register_file/Register_file.v|
+!i113 1
+R1
+n@register_file
+vRST_SYNC
+R13
+!i10b 1
+!s100 <QJCnQI:mOaEZf3EA:==k0
+R3
+IH4HV_6^Q9C[a]30TM=B^^2
+R4
+R5
+w1756983803
+8..\Reset_syncrhonizer\RST_SYNC.v
+F..\Reset_syncrhonizer\RST_SYNC.v
+!i122 34
+L0 1 35
+R6
+r1
+!s85 0
+31
+R14
+Z30 !s107 ..\Reset_syncrhonizer\RST_SYNC.v|../Reset_syncrhonizer/RST_SYNC_tb.v|../Reset_syncrhonizer/RST_SYNC.v|
+Z31 !s90 -reportprogress|300|../Reset_syncrhonizer/RST_SYNC.v|../Reset_syncrhonizer/RST_SYNC_tb.v|
+!i113 1
+R1
+n@r@s@t_@s@y@n@c
+vRST_SYNC_tb
+R13
+!i10b 1
+!s100 POk5[9TMCaT1=87_Q;?WK0
+R3
+IFmnJ?JN]1Y?D<8X4RQE:81
+R4
+R5
+w1756833572
+8../Reset_syncrhonizer/RST_SYNC_tb.v
+F../Reset_syncrhonizer/RST_SYNC_tb.v
+!i122 34
+L0 3 41
+R6
+r1
+!s85 0
+31
+R14
+R30
+R31
+!i113 1
+R1
+n@r@s@t_@s@y@n@c_tb
+vSerializer
+R17
+!i10b 1
+!s100 ?8@GSD=TPUZSDWg>eB?YF3
+R3
+ICedFgR@b]9HNVgdR2P0d[1
+R4
+R5
+R26
+8../UART_TX/Serializer.v
+F../UART_TX/Serializer.v
+!i122 38
+L0 2 59
+R6
+r1
+!s85 0
+31
+R19
+R29
+R27
+!i113 1
+R1
+n@serializer
+vSHIFT_UNIT
+R2
+!i10b 1
+!s100 2Y:4bBC_0B<ZE0:3JdKZ63
+R3
+I]T[DTgzY6Yf=zR2L?9iM<1
+R4
+R5
+w1757888767
+8../ALU/SHIFT_UNIT.v
+F../ALU/SHIFT_UNIT.v
+!i122 26
+R24
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 1
+R1
+n@s@h@i@f@t_@u@n@i@t
+vstart_checker
+R17
+!i10b 1
+!s100 N0MmJI=2VbWUPo5A@_lBM0
+R3
+IANDbhGBo12=NOElDI8bGM1
+R4
+R5
+R18
+8../UART_RX/start_checker.v
+F../UART_RX/start_checker.v
+!i122 37
+Z32 L0 1 27
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+vstop_checker
+R17
+!i10b 1
+!s100 KHBFHX5egHPaM;>1[Y]1W3
+R3
+ILV[Jh;0h04DjoRFERiDd@0
+R4
+R5
+R18
+8../UART_RX/stop_checker.v
+F../UART_RX/stop_checker.v
+!i122 37
+R32
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+vSYS_CTRL
+R13
+!i10b 1
+!s100 jEYWJbFZ<_IzcDl[<;SX10
+R3
+IXLhPicC=k13U<2>TX[mBD1
+R4
+R5
+w1758922414
+8../System_control/SYS_CTRL.v
+F../System_control/SYS_CTRL.v
+!i122 36
+L0 1 361
+R6
+r1
+!s85 0
+31
+R14
+!s107 ../System_control/SYS_CTRL.v|
+!s90 -reportprogress|300|../System_control/SYS_CTRL.v|
+!i113 1
+R1
+n@s@y@s_@c@t@r@l
+vSYS_TOP
+R13
+!i10b 1
+!s100 4^cbXe4Ji=EhMOGKm9`1j2
+R3
+I>?mh<A<aTSjz1RXXo]]il3
+R4
+R5
+w1759058875
+8..\SYS_TOP\SYS_TOP.v
+F..\SYS_TOP\SYS_TOP.v
+!i122 35
+L0 62 246
+R6
+r1
+!s85 0
+31
+R14
+Z33 !s107 ..\SYS_TOP\SYS_TOP.v|../SYS_TOP/SYS_TOP_tb.v|../SYS_TOP/SYS_TOP.v|
+Z34 !s90 -reportprogress|300|../SYS_TOP/SYS_TOP.v|../SYS_TOP/SYS_TOP_tb.v|
+!i113 1
+R1
+n@s@y@s_@t@o@p
+vSYS_TOP_tb
+R13
+!i10b 1
+!s100 iozEe8U?dXa<lK^S9e59G2
+R3
+IjeYaGgmhXl=g`M8:KFGPN0
+R4
+R5
+w1759058854
+8../SYS_TOP/SYS_TOP_tb.v
+F../SYS_TOP/SYS_TOP_tb.v
+!i122 35
+L0 4 188
+R6
+r1
+!s85 0
+31
+R14
+R33
+R34
+!i113 1
+R1
+n@s@y@s_@t@o@p_tb
+vUART_RX
+R17
+!i10b 1
+!s100 `EUU9o^c=e`2k?YJkIU?01
+R3
+IdiF]j5A0C7OOn;7UI>jb80
+R4
+R5
+w1758554123
+8..\UART_RX\UART_RX.v
+F..\UART_RX\UART_RX.v
+!i122 37
+L0 10 125
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+n@u@a@r@t_@r@x
+vUART_RX_FSM
+R17
+!i10b 1
+!s100 X8HF`8d?2UF^c?Hn7>aG_1
+R3
+I7Jc_k?@4jCAzJaQD660OT3
+R4
+R5
+R18
+8../UART_RX/UART_RX_FSM.v
+F../UART_RX/UART_RX_FSM.v
+!i122 37
+L0 1 202
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+n@u@a@r@t_@r@x_@f@s@m
+vUART_RX_MUX
+R17
+!i10b 1
+!s100 oZ^Yhk7d8[<D;6F19e`n_0
+R3
+IR?8jNg=J7L`>efCFD=IhV2
+R4
+R5
+R18
+8../UART_RX/UART_RX_MUX.v
+F../UART_RX/UART_RX_MUX.v
+!i122 37
+R28
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+n@u@a@r@t_@r@x_@m@u@x
+vUART_RX_tb
+R17
+!i10b 1
+!s100 hHIlP[]D@Qoffe1BkBRa:0
+R3
+Ie[FKEV6FcNl4kdgh>Mhk80
+R4
+R5
+R18
+8../UART_RX/UART_RX_tb.v
+F../UART_RX/UART_RX_tb.v
+!i122 37
+L0 16 226
+R6
+r1
+!s85 0
+31
+R19
+R20
+R21
+!i113 1
+R1
+n@u@a@r@t_@r@x_tb
+vUART_TX
+R17
+!i10b 1
+!s100 cji?Omcf03AnYH122A49f3
+R3
+IW2[W3>5BCKJHbN47X74IJ1
+R4
+R5
+w1758307060
+8../UART_TX/UART_TX.v
+F../UART_TX/UART_TX.v
+!i122 38
+L0 7 67
+R6
+r1
+!s85 0
+31
+R19
+R29
+R27
+!i113 1
+R1
+n@u@a@r@t_@t@x
+vuart_tx_fsm
+R17
+!i10b 1
+!s100 4FSC8>PJdJmiV@mB0M2I11
+R3
+I6;ASh7L;G=2jzonNzb6ZH2
+R4
+R5
+R26
+8../UART_TX/uart_tx_fsm.v
+F../UART_TX/uart_tx_fsm.v
+!i122 38
+L0 2 135
+R6
+r1
+!s85 0
+31
+R19
+R29
+R27
+!i113 1
+R1

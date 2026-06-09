@@ -1,0 +1,1 @@
+-1 12 64 16 0 114 5034 49 2 FMR_ELAB-034/home/IC/Projects/System/RTL/Asyncrhonous_FIFO/FIFO_wprt_wfull.v/FIFO_wprt_wfullComparison with unknown, don't care or tristate will always be false, may cause simulation and synthesis mismatch.

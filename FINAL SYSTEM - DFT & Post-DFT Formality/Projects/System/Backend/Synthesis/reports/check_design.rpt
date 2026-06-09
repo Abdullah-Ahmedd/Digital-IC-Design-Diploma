@@ -1,0 +1,72 @@
+ 
+****************************************
+check_design summary:
+Version:     K-2015.06
+Date:        Wed Oct  1 05:53:04 2025
+****************************************
+
+                   Name                                            Total
+--------------------------------------------------------------------------------
+Inputs/Outputs                                                      2
+    Unconnected ports (LINT-28)                                     1
+    Constant outputs (LINT-52)                                      1
+
+Cells                                                              34
+    Cells do not drive (LINT-1)                                    22
+    Connected to power or ground (LINT-32)                          7
+    Nets connected to multiple pins on same cell (LINT-33)          1
+    Leaf pins connected to undriven nets (LINT-58)                  3
+    Cells have undriven hier pins (LINT-59)                         1
+
+Nets                                                                2
+    Unloaded nets (LINT-2)                                          1
+    Undriven nets (LINT-3)                                          1
+--------------------------------------------------------------------------------
+
+Warning: In design 'ClkDiv', cell 'C125' does not drive any nets. (LINT-1)
+Warning: In design 'DATA_SYNC_00000002_00000008', cell 'B_1' does not drive any nets. (LINT-1)
+Warning: In design 'edge_bit_counter', cell 'C115' does not drive any nets. (LINT-1)
+Warning: In design 'edge_bit_counter', cell 'C124' does not drive any nets. (LINT-1)
+Warning: In design 'edge_bit_counter', cell 'C127' does not drive any nets. (LINT-1)
+Warning: In design 'data_sampling', cell 'C87' does not drive any nets. (LINT-1)
+Warning: In design 'deserializer_00000008', cell 'B_1' does not drive any nets. (LINT-1)
+Warning: In design 'parity_checker_00000008', cell 'C346' does not drive any nets. (LINT-1)
+Warning: In design 'UART_RX_FSM_00000008', cell 'B_16' does not drive any nets. (LINT-1)
+Warning: In design 'UART_RX_FSM_00000008', cell 'B_17' does not drive any nets. (LINT-1)
+Warning: In design 'UART_RX_FSM_00000008', cell 'B_18' does not drive any nets. (LINT-1)
+Warning: In design 'UART_RX_FSM_00000008', cell 'B_19' does not drive any nets. (LINT-1)
+Warning: In design 'Serializer_00000008', cell 'C99' does not drive any nets. (LINT-1)
+Warning: In design 'FIFO_wprt_wfull_00000004', cell 'B_0' does not drive any nets. (LINT-1)
+Warning: In design 'FIFO_rptr_rempty_00000004', cell 'B_0' does not drive any nets. (LINT-1)
+Warning: In design 'ARITHMATIC_UNIT_00000008_00000008', cell 'C87' does not drive any nets. (LINT-1)
+Warning: In design 'ARITHMATIC_UNIT_00000008_00000008', cell 'C88' does not drive any nets. (LINT-1)
+Warning: In design 'ARITHMATIC_UNIT_00000008_00000008', cell 'C89' does not drive any nets. (LINT-1)
+Warning: In design 'ARITHMATIC_UNIT_00000008_00000008', cell 'C90' does not drive any nets. (LINT-1)
+Warning: In design 'CMP_UNIT_00000008_00000008', cell 'C94' does not drive any nets. (LINT-1)
+Warning: In design 'CMP_UNIT_00000008_00000008', cell 'C96' does not drive any nets. (LINT-1)
+Warning: In design 'CMP_UNIT_00000008_00000008', cell 'C98' does not drive any nets. (LINT-1)
+Warning: In design 'SYS_TOP', net 'UARTRX/parity_checker_enable_internal' driven by pin 'UARTRX/FSM1/parity_checker_enable' has no loads. (LINT-2)
+Warning: In design 'SYS_TOP', net 'UARTRX/parity_checker_enable' has no drivers.  Logic 0 assumed. (LINT-3)
+Warning: In design 'data_sampling', port 'prescale[0]' is not connected to any nets. (LINT-28)
+Warning: In design 'SYS_TOP', a pin on submodule 'clock_divider_UART_RX' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_div_ratio[7]' is connected to logic 0. 
+Warning: In design 'SYS_TOP', a pin on submodule 'clock_divider_UART_RX' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_div_ratio[6]' is connected to logic 0. 
+Warning: In design 'SYS_TOP', a pin on submodule 'clock_divider_UART_RX' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_div_ratio[5]' is connected to logic 0. 
+Warning: In design 'SYS_TOP', a pin on submodule 'clock_divider_UART_RX' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_div_ratio[4]' is connected to logic 0. 
+Warning: In design 'SYS_TOP', a pin on submodule 'clock_divider_UART_RX' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'i_div_ratio[3]' is connected to logic 0. 
+Warning: In design 'UART_TX_00000008', a pin on submodule 'U0_mux' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'IN_0' is connected to logic 0. 
+Warning: In design 'UART_TX_00000008', a pin on submodule 'U0_mux' is connected to logic 1 or logic 0. (LINT-32)
+   Pin 'IN_3' is connected to logic 1. 
+Warning: In design 'SYS_TOP', the same net is connected to more than one pin on submodule 'clock_divider_UART_RX'. (LINT-33)
+   Net '*Logic0*' is connected to pins 'i_div_ratio[7]', 'i_div_ratio[6]'', 'i_div_ratio[5]', 'i_div_ratio[4]', 'i_div_ratio[3]'.
+Warning: In design 'SYS_CTRL_00000008_00000004', output port 'clk_div_en' is connected directly to 'logic 1'. (LINT-52)
+Warning: In design 'parity_checker_00000008', input pin 'A' of leaf cell 'B_5' is connected to undriven net 'parity_checker_enable'.  (LINT-58)
+Warning: In design 'parity_checker_00000008', input pin 'A' of leaf cell 'I_16' is connected to undriven net 'parity_checker_enable'.  (LINT-58)
+Warning: In design 'parity_checker_00000008', input pin 'B' of leaf cell 'C346' is connected to undriven net 'parity_checker_enable'.  (LINT-58)
+Warning: In design 'UART_RX_00000008', input pin 'parity_checker_enable' of hierarchical cell 'pc' has one or more internal loads, but is not connected to any nets. 'Logic 0' is assumed. (LINT-59)
+1
